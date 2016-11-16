@@ -1,13 +1,22 @@
 #Welcome to the TwitterBot wiki!
 
-Be sure to read the README.txt for credits and other information.
+**Be sure to read the <https://github.com/GraysonSpidle/TwitterBot/blob/master/README.txt> for credits and other information.**
 
-##WHAT IT DOES
-In regards to Twitter, TwitterBot will attempt to connect to your Twitter application and your Twitter account and attempt to:
+##What it does
+**In regards to Twitter, TwitterBot will attempt to connect to your Twitter application and your Twitter account in an attempt to:**
 * Read the account's home timeline
-* Read the accounts mention timeline
+* Read the account's mention timeline
 * Read the account's direct messages
 * Write tweets in response to posts on the home timeline and post them on the account's behalf
 * Write tweets in response to mentions and post them on the account's behalf
-* Retrieve data from the Cleverbot servers to generate a reply in its posts
+
+**In regards to outside interaction, TwitterBot will connect to outside sources in an attempt to:**
+* Send and retrieve data from the Twitter servers
+* Send and retrieve data from the Cleverbot servers
+
+**In regards to local file interaction, TwitterBot will attempt to:**
+* Read files' contents
+* Write to files 
+
+
 

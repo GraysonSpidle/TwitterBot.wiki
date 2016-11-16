@@ -1,6 +1,6 @@
 #Welcome to the TwitterBot wiki!
 
-**Be sure to read the <https://github.com/GraysonSpidle/TwitterBot/blob/master/README.txt> for credits and other information.**
+**Be sure to read the <https://raw.githubusercontent.com/GraysonSpidle/TwitterBot/master/README.txt> for credits and other information.**
 
 ##What it does
 **In regards to Twitter, TwitterBot will attempt to connect to your Twitter application and your Twitter account in an attempt to:**
